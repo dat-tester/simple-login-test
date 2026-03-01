@@ -1,0 +1,60 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e4]:
+  - generic [ref=e8]:
+    - link [ref=e10] [cursor=pointer]:
+      - /url: javascript:void(0)
+      - img [ref=e11]
+    - generic [ref=e12]:
+      - heading "Sign up" [level=3] [ref=e14]
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e18]:
+            - img [ref=e20]
+            - textbox "Name" [ref=e22]: Test User
+          - generic [ref=e23]:
+            - generic [ref=e24]:
+              - img [ref=e26]
+              - textbox "Username" [ref=e28]: testuser123
+            - text: The username already exists.
+          - generic [ref=e29]:
+            - generic [ref=e30]:
+              - img [ref=e32]
+              - textbox "Email" [ref=e34]: testuser123@gmail.com
+            - text: The email already exists.
+          - generic [ref=e36]:
+            - img [ref=e38]
+            - textbox "Password" [ref=e40]: Test@12345
+            - img [ref=e42] [cursor=pointer]
+          - button "Sign up" [active] [ref=e44] [cursor=pointer]:
+            - generic [ref=e45]: Sign up
+        - generic [ref=e46]:
+          - text: By clicking Sign Up, you agree to our
+          - link "Terms of Service" [ref=e47] [cursor=pointer]:
+            - /url: /php82/shaun1n69/sp/terms-of-service
+          - text: and
+          - link "Privacy Policy" [ref=e48] [cursor=pointer]:
+            - /url: /php82/shaun1n69/sp/privacy-policy
+          - text: .
+        - generic [ref=e50]:
+          - text: Already had an account?
+          - link "Login" [ref=e51] [cursor=pointer]:
+            - /url: /php82/shaun1n69/login
+  - generic [ref=e52]:
+    - list [ref=e53]:
+      - listitem [ref=e54]:
+        - link "Terms of Service ." [ref=e55] [cursor=pointer]:
+          - /url: /php82/shaun1n69/sp/terms-of-service
+      - listitem [ref=e56]:
+        - link "Privacy Policy ." [ref=e57] [cursor=pointer]:
+          - /url: /php82/shaun1n69/sp/privacy-policy
+      - listitem [ref=e58]:
+        - link "About us ." [ref=e59] [cursor=pointer]:
+          - /url: /php82/shaun1n69/sp/about-us
+      - listitem [ref=e60]:
+        - link "Contact us" [ref=e61] [cursor=pointer]:
+          - /url: /php82/shaun1n69/contact
+    - text: Copyright by Sitename ·
+    - button "English" [ref=e62] [cursor=pointer]
+```
